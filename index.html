@@ -9,8 +9,11 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--fg); line-height: 1.65; padding: 48px 20px; }
     main { max-width: 720px; margin: 0 auto; background: var(--card); border: 1px solid #2a2e40; border-radius: 18px; padding: 36px; }
-    h1 { font-size: 2rem; color: var(--coral); margin-bottom: 10px; }
-    p { color: var(--muted); margin-bottom: 20px; }
+    .brand { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+    .brand img { width: 72px; height: 72px; border-radius: 18px; border: 2px solid #2a2e40; }
+    h1 { font-size: 2rem; color: var(--coral); line-height: 1.1; }
+    .sub { font-size: 0.95rem; color: var(--cyan); margin-top: 4px; }
+    p { color: var(--muted); margin-bottom: 18px; }
     .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
     a.btn { display: inline-block; padding: 10px 18px; border-radius: 999px; text-decoration: none; font-weight: 600; background: #272b3b; color: var(--fg); border: 1px solid var(--cyan); }
     a.btn:hover { background: var(--cyan); color: #003736; }
@@ -18,12 +21,17 @@
 </head>
 <body>
   <main>
-    <h1>ToonBeat Studio</h1>
-    <p>A creator workspace for producing original 2D cartoon comedy shorts and managing publishing across TikTok, YouTube Shorts, and Instagram Reels from one place.</p>
+    <div class="brand">
+      <img src="./avatar.png" alt="ToonBeat Studio avatar" />
+      <div>
+        <h1>ToonBeat Studio</h1>
+        <div class="sub">2D Cartoon Comedy Shorts</div>
+      </div>
+    </div>
+    <p>Original 2D cartoon comedy shorts creator and personal multi-platform publishing workspace for TikTok, YouTube Shorts, and Instagram Reels.</p>
     <div class="links">
       <a class="btn" href="./terms.html">Terms of Service</a>
       <a class="btn" href="./privacy.html">Privacy Policy</a>
-      <a class="btn" href="https://github.com/a-BRout/toonbeat-studio">GitHub Repo</a>
     </div>
   </main>
 </body>
